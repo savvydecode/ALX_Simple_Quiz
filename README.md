@@ -30,3 +30,35 @@ Repo:
 
 GitHub repository: ALX_Simple_Quiz
 File: styles.css, index.html, quiz.js
+
+
+
+
+2. BUILD A SIMPLE CALCULATOR
+JavaScript Task Instructions
+Objective: Implement the JavaScript to make the calculator operational. Each button should perform its respective arithmetic operation on the two input numbers and display the result.
+
+JavaScript Implementation:
+
+Implement Arithmetic Functions: Each arithmetic operation (add, subtract, multiply, divide) should have its own function. For example:
+function add(number1, number2) {
+    return number1 + number2;
+}
+Implement similar functions for subtraction, multiplication, and division.
+
+Attach Event Listeners: For each operation button, add an event listener that calls the corresponding arithmetic function when clicked. Use the input values from the number fields as arguments for these functions. Display the result in the #calculation-result span.
+Example for the addition button:
+
+document.getElementById('add').addEventListener('click', function() {
+    const number1 = parseFloat(document.getElementById('number1').value) || 0;
+    const number2 = parseFloat(document.getElementById('number2').value) || 0;
+    const result = add(number1, number2);
+    document.getElementById('calculation-result').textContent = result;
+});
+Repeat similar steps to attach event listeners for the subtract, multiply, and divide buttons.
+
+Ensure Input Validation: Convert input values to numbers (using parseFloat) to ensure the calculations are correct. Provide default values to handle empty inputs.
+Repo:
+
+GitHub repository: ALX_Simple_Quiz
+File: calculator.html, calculator.css, calculator.js
